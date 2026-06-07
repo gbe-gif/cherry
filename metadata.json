@@ -1,0 +1,6 @@
+{
+  "name": "창활태허 (蒼闊太虛) 인물 소개",
+  "description": "17~18세기 동양 판타지풍의 텍스트 롤플레잉 세계관과 핵심 인물들을 소개하는 모바일 웹페이지입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,10 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@300;400;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Noto Serif KR", ui-serif, Georgia, Cambria, "Times New Roman", Times, serif;
+  --color-ink: #0F0F0F;
+  --color-gold: #D4AF37;
+  --color-cherry: #8B0000;
+  --color-paper: #1A1A1A;
+}
