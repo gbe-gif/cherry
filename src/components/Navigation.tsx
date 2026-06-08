@@ -1,7 +1,7 @@
-import { BookOpen, Crown, Sword, Users } from 'lucide-react';
+import { BookOpen, Crown, Sword, Users, Image as ImageIcon } from 'lucide-react';
 import React from 'react';
 
-export type TabId = 'worldview' | 'taeyul' | 'heeryang' | 'family';
+export type TabId = 'worldview' | 'taeyul' | 'heeryang' | 'family' | 'gallery';
 
 interface NavigationProps {
   activeTab: TabId;
@@ -14,6 +14,7 @@ export function Navigation({ activeTab, onTabChange }: NavigationProps) {
     { id: 'taeyul', label: '태율', icon: Crown },
     { id: 'heeryang', label: '희량', icon: Sword },
     { id: 'family', label: '가문원', icon: Users },
+    { id: 'gallery', label: '수록화', icon: ImageIcon },
   ];
 
   return (

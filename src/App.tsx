@@ -9,6 +9,7 @@ import { WorldviewTab } from './components/WorldviewTab';
 import { TaeyulTab } from './components/TaeyulTab';
 import { HeeryangTab } from './components/HeeryangTab';
 import { FamilyTab } from './components/FamilyTab';
+import { GalleryTab } from './components/GalleryTab';
 
 export default function App() {
   const [activeTab, setActiveTab] = useState<TabId>('worldview');
@@ -31,6 +32,7 @@ export default function App() {
         {activeTab === 'taeyul' && <TaeyulTab />}
         {activeTab === 'heeryang' && <HeeryangTab />}
         {activeTab === 'family' && <FamilyTab />}
+        {activeTab === 'gallery' && <GalleryTab />}
       </main>
 
       <Navigation activeTab={activeTab} onTabChange={setActiveTab} />
